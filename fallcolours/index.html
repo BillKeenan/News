@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "Fall Colours Tour 2026 — N.E.W.S."
-description: "Join us for the 7th Annual Fall Colours Ride on Manitoulin Island, September 25-27, 2026."
+title: "Fall Colours Tour — N.E.W.S."
+description: "The N.E.W.S. Fall Colours Tour is an annual fall gathering of riders. In 2026 the 7th annual ride took us around Manitoulin Island."
 ---
 
 <script>
@@ -10,23 +10,6 @@ document.addEventListener('DOMContentLoaded', function() {
     if (navLogo) {
         navLogo.href = '/';
     }
-
-    const posterLink = document.querySelector('.lightbox-poster');
-    if (posterLink) {
-        const gallery = lightGallery(posterLink, {
-            download:         false,
-            counter:          false,
-            closable:         true,
-            backdropDuration: 200,
-        });
-
-        document.addEventListener('click', (e) => {
-            const lgImage = document.querySelector('.lg-image');
-            if (lgImage && lgImage.contains(e.target)) {
-                gallery.closeGallery();
-            }
-        });
-    }
 });
 </script>
 
@@ -34,179 +17,42 @@ document.addEventListener('DOMContentLoaded', function() {
     <div class="section-inner">
         <!-- Header -->
         <div class="reveal">
-            <span class="section-label">7th Annual Event</span>
-            <h1 class="page-title">Fall Colours Tour 2026</h1>
+            <span class="section-label">An Annual Gathering</span>
+            <h1 class="page-title">Fall Colours Tour</h1>
             <div class="section-rule"></div>
-            <p class="page-subtitle">Manitoulin Island • September 25–27, 2026</p>
+            <p class="page-subtitle">Every fall, N.E.W.S. brothers and friends hit the road to chase the colours of northern Ontario.</p>
         </div>
 
-        <!-- Poster -->
-        <div class="event-poster-detail reveal">
-            <a href="/images/fall-colours-2026-poster-v2.png" data-lg-size="1080x1350" class="lightbox-poster">
-                <img src="/images/fall-colours-2026-poster-v2.png" alt="Fall Colours Tour 2026 — September 25-27, Manitoulin Island">
-            </a>
-        </div>
-
-        <!-- Join CTA -->
-        <div class="content-block reveal" style="background: var(--dark); padding: 30px; border-left: 4px solid var(--gold); border-radius: 8px; margin: 40px 0;">
-            <p style="margin: 0;"><strong style="color: var(--gold); font-size: 1.1rem;">✓ You Can Still Join the Ride!</strong></p>
-            <p style="margin-top: 15px; font-size: 0.95rem; margin-bottom: 0;">While cottage accommodations at Hutchinson's are fully booked, <strong>you can absolutely still join us for the ride</strong>. Many riders arrange their own lodging, camp, or participate as day riders for Saturday's main circumnavigation. The camaraderie and adventure are what matter most!</p>
-            <div style="margin-top: 20px; padding-top: 20px; border-top: 1px solid var(--gold);">
-                <p style="margin-top: 0; margin-bottom: 10px;"><strong>Accommodation Options:</strong></p>
-                <ul style="margin: 10px 0; padding-left: 20px;">
-                    <li>Join us at Hutchinson's (if you get off the waitlist)</li>
-                    <li>Find your own accommodation on Manitoulin Island</li>
-                    <li>Camp at one of the many campgrounds on Manitoulin Island</li>
-                    <li>Participate as a day rider for Saturday's ride</li>
-                </ul>
-            </div>
-        </div>
-
-        <!-- Quick Facts -->
-        <div class="quick-facts reveal">
-            <div class="fact-box">
-                <div class="fact-icon">📅</div>
-                <div class="fact-content">
-                    <p class="fact-label">Dates</p>
-                    <p class="fact-value">Friday–Sunday<br>September 25–27, 2026</p>
-                </div>
-            </div>
-            <div class="fact-box">
-                <div class="fact-icon">📍</div>
-                <div class="fact-content">
-                    <p class="fact-label">Location</p>
-                    <p class="fact-value">Hutchinson's Cottages<br>Manitoulin Island, ON</p>
-                </div>
-            </div>
-            <div class="fact-box">
-                <div class="fact-icon">💵</div>
-                <div class="fact-content">
-                    <p class="fact-label">Cost</p>
-                    <p class="fact-value">$140 per person<br>(accommodations + meals)</p>
-                </div>
-            </div>
-            <div class="fact-box">
-                <div class="fact-icon">🏍️</div>
-                <div class="fact-content">
-                    <p class="fact-label">Main Ride</p>
-                    <p class="fact-value">Saturday 26th<br>Island circumnavigation</p>
-                </div>
-            </div>
-        </div>
-
-        <!-- Overview -->
+        <!-- About -->
         <div class="content-block reveal">
-            <h2 class="block-title">Join Us for a Spectacular Ride!</h2>
-            <p>Experience the breathtaking fall colours of Manitoulin Island on a guided motorcycle ride. This is a relaxed, fun gathering for riders of all skill levels to celebrate the season and brotherhood on two wheels.</p>
-            <div class="highlight-box">
-                <strong>📅 Meet at Hutchinson's Cottages and Campground by 5:00 PM Friday</strong>
+            <h2 class="block-title">About the Tour</h2>
+            <p>The Fall Colours Tour is a relaxed, fun weekend for riders of all skill levels to celebrate the season and brotherhood on two wheels. Each year brings a new destination, a guided day ride through the autumn scenery, shared meals, and plenty of fellowship around the fire.</p>
+            <p>We'll announce the next tour here once the plans are set. Questions in the meantime? Reach us at <a href="mailto:contact@wsnews.ca" class="info-link">contact@wsnews.ca</a>.</p>
+        </div>
+
+        <!-- Latest Tour -->
+        <div class="content-block reveal">
+            <h2 class="block-title">Most Recent: 2026 — Manitoulin Island</h2>
+            <p>Our 7th annual tour took us to Manitoulin Island over the weekend of September 25–27, 2026, with cottages at Hutchinson's Cottages and Campground. The highlight was Saturday's guided circumnavigation of the island under fall colours, with a chilli dinner on Friday and an evening fire to finish the day.</p>
+
+
+            <div class="past-photos reveal">
+                <img src="/images/fall-colours-2026-4854.jpg" alt="N.E.W.S. riders gathered on the shore for a group photo, 2026" loading="lazy">
+                <img src="/images/fall-colours-2026-4825.jpg" alt="Waterfall surrounded by autumn foliage, 2026" loading="lazy">
+                <img src="/images/fall-colours-2026-4821.jpg" alt="Riders around a lakeside campfire at night, 2026" loading="lazy">
             </div>
         </div>
 
-        <!-- What's Included -->
+        <!-- Past Tours -->
         <div class="content-block reveal">
-            <h2 class="block-title">What's Included</h2>
-            <ul class="benefits-list">
-                <li><strong>Accommodations</strong> at Hutchinson's Cottages and Campground</li>
-                <li><strong>Meals:</strong> Friday chilli dinner, Saturday breakfast, Saturday dinner</li>
-                <li><strong>Saturday lunch:</strong> Self-purchase at a restaurant (on your own)</li>
-                <li><strong>Guided day tour</strong> around Manitoulin Island through fall scenery</li>
-                <li><strong>Fellowship</strong> with fellow riders from across the district</li>
-            </ul>
-            <div class="highlight-box" style="margin-top: 20px;">
-                <strong>Cost: $140 per person (payment in advance to secure your spot)</strong>
-            </div>
-        </div>
-
-        <!-- Schedule -->
-        <div class="content-block reveal">
-            <h2 class="block-title">Schedule</h2>
-
-            <div class="schedule-item">
-                <h3 class="schedule-day">Friday, September 25</h3>
-                <ul class="schedule-list">
-                    <li>Depart early from home</li>
-                    <li><strong>Arrive at Hutchinson's Lodge by 5:00 PM</strong></li>
-                    <li>Check in and settle</li>
-                    <li>Chilli dinner</li>
-                </ul>
-            </div>
-
-            <div class="schedule-item">
-                <h3 class="schedule-day">Saturday, September 26</h3>
-                <ul class="schedule-list">
-                    <li>Breakfast (included)</li>
-                    <li>Day tour around Manitoulin Island — scenic fall colours route</li>
-                    <li>Lunch — self-purchase at a restaurant (on your own)</li>
-                    <li>Dinner (included)</li>
-                </ul>
-            </div>
-
-            <div class="schedule-item">
-                <h3 class="schedule-day">Sunday, September 27</h3>
-                <ul class="schedule-list">
-                    <li>Breakfast</li>
-                    <li>Ride home</li>
-                </ul>
-            </div>
-        </div>
-
-        <!-- Ferry Information -->
-        <div class="content-block reveal">
-            <h2 class="block-title">Ferry Information (Optional)</h2>
-            <p><strong>Chi-Cheemaun Ferry</strong> (Tobermory ↔ Manitoulin Island)</p>
-            <p><em>The ferry is optional. Participants may choose their own route or self-book ferry reservations.</em></p>
-
-            <p style="margin-top: 20px; font-weight: bold;">September Schedule (Off-Peak: Sept 8 - Oct 18)</p>
-
-            <div class="ferry-table reveal">
-                <div class="ferry-column">
-                    <h4>Tobermory to South Baymouth</h4>
-                    <ul class="ferry-times">
-                        <li>08:50 → 10:50</li>
-                        <li>13:30 → 15:30</li>
-                        <li>18:10 → 19:55 (Fri only)</li>
-                    </ul>
-                </div>
-                <div class="ferry-column">
-                    <h4>South Baymouth to Tobermory</h4>
-                    <ul class="ferry-times">
-                        <li>11:10 → 13:10</li>
-                        <li>15:50 → 17:50</li>
-                        <li>20:15 → 22:00 (Fri only)</li>
-                    </ul>
-                </div>
-            </div>
-
-            <div class="info-box reveal">
-                <strong>Ferry Booking:</strong> Visit <a href="https://www.ontarioferries.com/reservations/login.php" target="_blank" rel="noopener noreferrer">ontarioferries.com</a>
-                <br><strong>Note:</strong> Allow 30 minutes for boarding. Crossing time is approximately 2 hours.
-            </div>
-        </div>
-
-        <!-- Accommodations -->
-        <div class="content-block reveal">
-            <h2 class="block-title">Accommodations</h2>
-            <div class="info-box">
-                <strong>Hutchinson's Cottages and Campground</strong><br>
-                Manitoulin Island, Ontario<br><br>
-                <a href="https://hutchinsonscottagesandcampground.ca" target="_blank" rel="noopener noreferrer" class="info-link">Visit their website</a>
-            </div>
-        </div>
-
-        <!-- Registration -->
-        <div class="content-block reveal">
-            <h2 class="block-title">How to Register</h2>
-            <div class="contact-box reveal">
-                <p><strong>Ready to join? Contact us:</strong></p>
-                <a href="mailto:contact@wsnews.ca" class="contact-link">contact@wsnews.ca</a>
-                <p style="font-size: 0.9rem; margin-top: 15px; color: var(--muted);">Please include your name, lodge, accommodation preference, and any dietary restrictions.</p>
-            </div>
+            <h2 class="block-title">Looking Back</h2>
+            <p>Past tours have taken us along Ontario's Tail of the Dragon in Algoma Country (2021) and to Tunnel Lake Training Post and Resort (2025). More photos from the road are in the <a href="/#gallery" class="info-link">chapter gallery</a>.</p>
+            {% include photo-carousel.html data_key="fall-colours" id="fall-colours-carousel" class="reveal" %}
         </div>
 
         <!-- Back to Main -->
         <div class="back-link reveal">
-            <a href="/#fall-colours">← Back to N.E.W.S. Main</a>
+            <a href="/">← Back to N.E.W.S. Main</a>
         </div>
     </div>
 </section>
@@ -515,5 +361,20 @@ document.addEventListener('DOMContentLoaded', function() {
         grid-template-columns: 1fr;
         gap: 20px;
     }
+}
+
+.past-photos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 16px;
+    margin-top: 30px;
+}
+
+.past-photos img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
 }
 </style>

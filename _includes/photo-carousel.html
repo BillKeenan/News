@@ -4,6 +4,7 @@
     <button class="carousel-btn prev" aria-label="Previous">&#8592;</button>
     <div class="photo-carousel" {% if include.id %}id="{{ include.id }}"{% endif %}>
         {% for item in _items %}
+        {% if include.photos_only and item.type == "video" %}{% continue %}{% endif %}
         <div class="carousel-slide">
             {% if item.type == "video" %}
             <button class="yt-thumb-btn" data-video-id="{{ item.video_id }}" aria-label="Play {{ item.title | default: 'video' }}">
