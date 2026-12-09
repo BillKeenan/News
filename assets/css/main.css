@@ -613,12 +613,17 @@ section { padding: 7rem 2rem; }
 
 /* HSN featured donation photo */
 .giving-feature {
-    position: relative;
-    width: 100%;
-    height: 380px;
-    overflow: hidden;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
     margin-bottom: 3rem;
 }
+.giving-feature-item {
+    position: relative;
+    height: 460px;
+    overflow: hidden;
+}
+.giving-feature-item a { display: block; width: 100%; height: 100%; }
 .giving-feature img {
     width: 100%;
     height: 100%;
@@ -1185,6 +1190,7 @@ footer {
 @media (max-width: 900px) {
     .about-grid    { grid-template-columns: 1fr; gap: 3rem; }
     .giving-cards  { grid-template-columns: 1fr; max-width: 420px; }
+    .giving-feature { grid-template-columns: 1fr; }
     .gallery-grid  { grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 640px) {
